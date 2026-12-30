@@ -8,7 +8,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.smartstore.app.ui.ActivationGate
 import com.smartstore.app.ui.MainViewModel
-import com.smartstore.app.ui.SmartStoreAppn
+import com.smartstore.app.ui.SmartStoreApp
 import com.smartstore.app.ui.setup.SetupGate
 
 class MainActivity : ComponentActivity() {
